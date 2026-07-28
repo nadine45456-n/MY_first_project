@@ -1,0 +1,276 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+}
+
+/* Header */
+
+header{
+    width:100%;
+    padding:20px 80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    top:0;
+    left:0;
+    background:rgba(0,0,0,.8);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.logo{
+    color:#d4af37;
+    font-size:32px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:.4s;
+}
+
+nav a:hover{
+    color:#d4af37;
+}
+
+/* Hero */
+
+.hero{
+    height:100vh;
+    background:url(images/hero.jpg) center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    padding:80px;
+}
+
+.content h1{
+    font-size:70px;
+}
+
+.content p{
+    margin:20px 0;
+    font-size:20px;
+}
+
+.content button{
+    padding:15px 40px;
+    border:none;
+    background:#d4af37;
+    color:black;
+    font-size:18px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.content button:hover{
+    background:white;
+    transform:scale(1.1);
+}
+
+/* Cars */
+
+.cars{
+    padding:100px 80px;
+    text-align:center;
+}
+
+.cars h2{
+    color:#d4af37;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:300px;
+    background:#1a1a1a;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin-top:20px;
+}
+
+.card p{
+    color:#d4af37;
+    margin:15px;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px #d4af37;
+}
+
+/* Brands */
+
+.brands{
+    padding:100px 80px;
+    text-align:center;
+}
+
+.brands h2{
+    color:#d4af37;
+    margin-bottom:40px;
+}
+
+.brand-box{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.brand-box div{
+    width:200px;
+    padding:40px;
+    background:#1a1a1a;
+    border-radius:20px;
+    transition:.4s;
+}
+
+.brand-box i{
+    font-size:40px;
+    color:#d4af37;
+    margin-bottom:15px;
+}
+
+.brand-box div:hover{
+    transform:scale(1.08);
+}
+
+/* About */
+
+.about{
+    padding:100px;
+    text-align:center;
+}
+
+.about h2{
+    color:#d4af37;
+    margin-bottom:20px;
+}
+
+.about p{
+    max-width:700px;
+    margin:auto;
+    line-height:2;
+}
+
+/* Contact */
+
+.contact{
+    padding:100px;
+    text-align:center;
+}
+
+.contact h2{
+    color:#d4af37;
+    margin-bottom:30px;
+}
+
+form{
+    width:500px;
+    max-width:90%;
+    margin:auto;
+}
+
+form input,
+form textarea{
+    width:100%;
+    padding:15px;
+    margin:15px 0;
+    border:none;
+    border-radius:10px;
+    background:#222;
+    color:white;
+}
+
+form textarea{
+    height:150px;
+    resize:none;
+}
+
+form button{
+    padding:15px 40px;
+    border:none;
+    background:#d4af37;
+    cursor:pointer;
+    border-radius:30px;
+    font-size:18px;
+    transition:.4s;
+}
+
+form button:hover{
+    background:white;
+}
+
+/* Footer */
+
+footer{
+    background:#111;
+    padding:25px;
+    text-align:center;
+    margin-top:50px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+header{
+    padding:20px;
+    flex-direction:column;
+}
+
+nav{
+    margin-top:15px;
+}
+
+.content h1{
+    font-size:45px;
+}
+
+.hero{
+    padding:30px;
+}
+
+.cards{
+    flex-direction:column;
+    align-items:center;
+}
+
+.brand-box{
+    flex-direction:column;
+    align-items:center;
+}
+
+}
+
